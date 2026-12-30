@@ -1,6 +1,6 @@
 {
-    "last_update": "2026-12-30 04:37",
-    "spot": 63.19,
+    "last_update": "2026-12-30 10:20",
+    "spot": 63.03,
     "data": [
         {
             "date": "2026-12-31",
@@ -21,9 +21,9 @@
         {
             "date": "2027-01-15",
             "max_pain": 58.0,
-            "call_oi": 1063362,
+            "call_oi": 1062205,
             "put_oi": 877058,
-            "pc_ratio": 0.8248,
+            "pc_ratio": 0.8257,
             "is_monthly": true
         },
         {
@@ -69,9 +69,9 @@
         {
             "date": "2027-06-17",
             "max_pain": 72.0,
-            "call_oi": 287591,
+            "call_oi": 287571,
             "put_oi": 300622,
-            "pc_ratio": 1.0453,
+            "pc_ratio": 1.0454,
             "is_monthly": true
         }
     ]
